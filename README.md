@@ -22,9 +22,14 @@ The goal of this project is to model past climate data and predict future temper
 
 ## 📈 Results
 
-* Best Model: (write your best model name)
-* R² Score: (write your value)
-* RMSE: (write your value)
+* Best Model:Random Forest
+* MAE: 0.63
+* R² Score: 0.9988
+* RMSE: 1.61
+
+## Model Comparison
+* Linear Regression performed poorly (R² = -263), indicating it could not capture the relationship in data
+* Random Forest performed significantly better due to its ability to model non-linear patterns
 
 ## 🔍 Key Insights
 
@@ -53,4 +58,5 @@ python your_script_name.py
 
 ## 📸 Visualizations
 
-(Add screenshots of graphs like temperature trend, CO2 vs temperature here)
+<img width="830" height="328" alt="image" src="https://github.com/user-attachments/assets/45ff08c3-cb27-4306-903e-a66aa808be8b" />
+
